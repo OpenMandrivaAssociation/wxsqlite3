@@ -7,12 +7,14 @@
 
 Name:           wxsqlite3
 Version:        4.12.7
-Release:        1
+Release:        2
 Summary:        C++ wrapper around the SQLite 3.x database
 Group:          System/Libraries
 License:        wxWidgets
 URL:            https://utelle.github.io/wxsqlite3
 Source0:        https://github.com/utelle/wxsqlite3/archive/v%{version}/%{name}-%{version}.tar.gz
+# sqlite3mc_amalgamation.c is C. automake 1.20 rejects the rebuild without AC_PROG_CC.
+Patch0:         wxsqlite3-4.12.7-ac-prog-cc.patch
 
 BuildRequires:	autoconf
 BuildRequires:	automake
