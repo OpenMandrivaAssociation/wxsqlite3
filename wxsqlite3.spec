@@ -1,4 +1,4 @@
-%global wxversion 3.2
+%global wxversion 3.4
 %global wxincdir %{_includedir}/wx-%{wxversion}
 %define major 0
 
